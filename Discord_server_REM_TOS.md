@@ -21,6 +21,7 @@
 4. No Witch-hunt 
     >Definition:
     >Witch-hunt(noun)  -  An attempt to find and publicly punish a group of people perceived as a threat, usually on ideological or political grounds.
+    
     4.1 Regardless of how just is the cause, REM does not condone harassment, and stalking of individuals. 
     4.2 All disciplinary and community actions will be executed by Mod team if deemed appropriate after private review. 
 5. Keep explicit NSFW topics to "*-NSFW" or 18+ marked channels only. Fleeting mention is usually ok unless too depraved. 
